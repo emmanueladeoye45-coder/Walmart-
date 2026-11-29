@@ -248,7 +248,7 @@
             <div class="guide-item">
                 <div class="check">✓</div>
                 <div>
-                    <b>Complete 4 or more offers</b>
+                    <b>Complete 4 to 6 deals</b>
                     <small>More deals, more rewards</small>
                 </div>
             </div>
@@ -297,13 +297,7 @@
         <!-- CONTINUE BUTTON -->
         <a href="https://giftclick.org/?offer_id=5488&aff_id=170050" class="cta-btn">Continue</a>
 
-        <!-- CALCULATOR -->
-        <div class="calculator">
-            <h3>Deals to complete (4-40):</h3>
-            <input type="number" id="dealsInput" class="calc-input" placeholder="You must complete 4+ deals to claim it" min="1" max="40">
-            <button class="calc-btn" onclick="calculateReward()">Calculate Reward</button>
-            <div id="calcResult" class="calc-result">Estimated Reward: $75</div>
-        </div>
+    
 
     </div>
 
@@ -312,36 +306,7 @@
             const answer = element.nextElementSibling;
             element.classList.toggle('active');
             answer.classList.toggle('open');
-        }
-
-        // Calculate Reward Logic (4 deals = $75, 40 deals = $750)
-        function calculateReward() {
-            const input = document.getElementById('dealsInput');
-            const resultDiv = document.getElementById('calcResult');
-            const deals = parseInt(input.value, 10);
-
-            if (isNaN(deals) || deals < 1) {
-                resultDiv.textContent = "Please enter a valid number of deals.";
-                resultDiv.classList.add('show');
-                return;
-            }
-
-            if (deals < 4) {
-                resultDiv.textContent = "You must complete 4+ deals to claim it.";
-                resultDiv.classList.add('show');
-                return;
-            }
-
-            if (deals >= 40) {
-                resultDiv.textContent = "Estimated Reward: $750";
-                resultDiv.classList.add('show');
-                return;
-            }
-
-            const baseReward = 75;
-            const maxReward = 750;
-            const maxDeals = 40;
-            const minDeals = 4;
+       
 
             const reward = baseReward + (deals - minDeals) * ((maxReward - baseReward) / (maxDeals - minDeals));
             const finalReward = Math.round(reward);
