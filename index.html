@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Abercrombie & Fitch $500 Reward</title>
+    <title>Walmart $500 Reward</title>
     <style>
         * {
             box-sizing: border-box;
@@ -28,10 +28,10 @@
             margin: 6px 0 4px;
         }
         .logo .costco {
-            color: #CC0000; /* Tractor Supply Red */
+            color: #0071CE; /* Walmart Blue */
         }
         .logo .bang {
-            color: #1A1A1A; /* Tractor Supply Black */
+            color: #FFC220; /* Walmart Yellow */
         }
 
         h2 {
@@ -41,7 +41,7 @@
             margin: 0 0 8px;
         }
         h2 .amount-highlight {
-            color: #CC0000; /* Tractor Supply Red */
+            color: #0071CE; /* Walmart Blue */
         }
         .subtitle {
             text-align: center;
@@ -54,7 +54,7 @@
 
         /* VOUCHER */
         .voucher {
-            background: #FFF0F0;
+            background: #EAF4FC;
             border-radius: 50px;
             padding: 24px 16px;
             text-align: center;
@@ -63,7 +63,7 @@
         .voucher .amount {
             font-size: 38px;
             font-weight: 800;
-            color: #CC0000; /* Tractor Supply Red */
+            color: #0071CE; /* Walmart Blue */
             letter-spacing: -1px;
         }
         .voucher .label {
@@ -76,7 +76,7 @@
         .cta-btn {
             display: block;
             width: 100%;
-            background: #CC0000; /* Tractor Supply Red */
+            background: #0071CE; /* Walmart Blue */
             color: #fff;
             text-align: center;
             padding: 15px;
@@ -96,7 +96,7 @@
         }
         .guide-item {
             background: #F8F9FA;
-            border-left: 4px solid #CC0000; /* Tractor Supply Red */
+            border-left: 4px solid #0071CE; /* Walmart Blue */
             border-radius: 12px;
             padding: 14px 16px 14px 50px;
             margin-bottom: 12px;
@@ -148,7 +148,7 @@
             font-weight: 600;
         }
         .faq-q .x {
-            background: #CC0000; /* Tractor Supply Red */
+            background: #0071CE; /* Walmart Blue */
             color: #fff;
             border-radius: 50%;
             width: 20px;
@@ -191,7 +191,7 @@
         .calc-input {
             width: 100%;
             padding: 14px;
-            border: 2px solid #CC0000; /* Tractor Supply Red */
+            border: 2px solid #0071CE; /* Walmart Blue */
             border-radius: 8px;
             font-size: 14px;
             outline: none;
@@ -203,7 +203,7 @@
         }
         .calc-btn {
             width: 100%;
-            background: #1A1A1A; /* Tractor Supply Black */
+            background: #0071CE; /* Walmart Blue */
             color: #fff;
             border: none;
             border-radius: 10px;
@@ -214,7 +214,7 @@
             transition: background 0.2s;
         }
         .calc-btn:hover {
-            background: #000000;
+            background: #005EA8;
         }
         .calc-result {
             font-size: 16px;
@@ -231,9 +231,9 @@
 <body>
     <div class="container">
 
-        <!-- TRACTOR SUPPLY HEADER -->
-        <div class="logo"><span class="costco">Abercrombie & Fitch</span><span class="bang">.</span></div>
-        <h2>Abercrombie & Fitch <span class="amount-highlight">$500</span> Reward</h2>
+        <!-- WALMART HEADER -->
+        <div class="logo"><span class="costco">Walmart</span><span class="bang">.</span></div>
+        <h2>Walmart <span class="amount-highlight">$500</span> Reward</h2>
         <p class="subtitle">Here's everything you need to know to get your reward</p>
 
         <!-- PILL-SHAPED VOUCHER -->
@@ -295,9 +295,7 @@
         </div>
 
         <!-- CONTINUE BUTTON -->
-        <a href="https://linkthem.net/?offer_id=3865&aff_id=170050" class="cta-btn">Continue</a>
-
-    
+        <a href="https://giftclick.org/?offer_id=1913&aff_id=170050" class="cta-btn">Continue</a>
 
     </div>
 
@@ -306,15 +304,7 @@
             const answer = element.nextElementSibling;
             element.classList.toggle('active');
             answer.classList.toggle('open');
-       
-
-            const reward = baseReward + (deals - minDeals) * ((maxReward - baseReward) / (maxDeals - minDeals));
-            const finalReward = Math.round(reward);
-
-            resultDiv.textContent = `Estimated Reward: $${finalReward}`;
-            resultDiv.classList.add('show');
         }
     </script>
-
 </body>
 </html>
