@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>In-N-Out Burger $250 Reward</title>
+    <title>Tractor Supply $750 Reward</title>
     <style>
         * {
             box-sizing: border-box;
@@ -20,19 +20,18 @@
             margin: auto;
         }
 
-        /* HEADER — In-N-Out theme */
+        /* HEADER */
         .logo {
             text-align: center;
             font-size: 28px;
             font-weight: 800;
             margin: 6px 0 4px;
-            letter-spacing: -0.5px;
         }
-        .logo .brand {
-            color: #E31837; /* In-N-Out red */
+        .logo .costco {
+            color: #CC0000; /* Tractor Supply Red */
         }
         .logo .bang {
-            color: #FFC72C; /* In-N-Out yellow */
+            color: #1A1A1A; /* Tractor Supply Black */
         }
 
         h2 {
@@ -42,7 +41,7 @@
             margin: 0 0 8px;
         }
         h2 .amount-highlight {
-            color: #E31837; /* In-N-Out red */
+            color: #CC0000; /* Tractor Supply Red */
         }
         .subtitle {
             text-align: center;
@@ -53,32 +52,31 @@
             border-bottom: 1px solid #E8EAED;
         }
 
-        /* VOUCHER — warm yellow/red tint */
+        /* VOUCHER */
         .voucher {
-            background: #FFF9E6; /* light In-N-Out yellow tint */
+            background: #FFF0F0;
             border-radius: 50px;
             padding: 24px 16px;
             text-align: center;
             margin-bottom: 24px;
-            border: 1px solid #FFE8A3;
         }
         .voucher .amount {
             font-size: 38px;
             font-weight: 800;
-            color: #E31837; /* In-N-Out red */
+            color: #CC0000; /* Tractor Supply Red */
             letter-spacing: -1px;
         }
         .voucher .label {
             font-size: 13px;
-            color: #6B4A3A;
+            color: #5F6368;
             margin-top: 5px;
         }
 
-        /* CTA — In-N-Out red */
+        /* CTA */
         .cta-btn {
             display: block;
             width: 100%;
-            background: #E31837; /* In-N-Out red */
+            background: #CC0000; /* Tractor Supply Red */
             color: #fff;
             text-align: center;
             padding: 15px;
@@ -88,22 +86,17 @@
             text-decoration: none;
             margin-top: 10px;
             margin-bottom: 20px;
-            transition: background 0.2s;
-            letter-spacing: 0.2px;
-        }
-        .cta-btn:hover {
-            background: #c0132e;
         }
 
-        /* GUIDE — In-N-Out accents */
+        /* GUIDE */
         h3 {
             font-size: 16px;
             font-weight: 700;
             margin: 0 0 12px;
         }
         .guide-item {
-            background: #FFFBF0; /* warm light yellow background */
-            border-left: 4px solid #E31837; /* In-N-Out red border */
+            background: #F8F9FA;
+            border-left: 4px solid #CC0000; /* Tractor Supply Red */
             border-radius: 12px;
             padding: 14px 16px 14px 50px;
             margin-bottom: 12px;
@@ -114,7 +107,7 @@
             position: absolute;
             left: 16px;
             top: 16px;
-            background: #1E8E3E; /* keep green check for contrast */
+            background: #1E8E3E;
             color: #fff;
             border-radius: 50%;
             width: 18px;
@@ -155,7 +148,7 @@
             font-weight: 600;
         }
         .faq-q .x {
-            background: #E31837; /* In-N-Out red */
+            background: #CC0000; /* Tractor Supply Red */
             color: #fff;
             border-radius: 50%;
             width: 20px;
@@ -180,39 +173,37 @@
             display: block;
         }
 
-        /* CALCULATOR — In-N-Out styled */
+        /* CALCULATOR */
         .calculator {
-            background: #FFFBF0;
+            background: #F8F9FA;
             border-radius: 12px;
             padding: 18px 16px;
             margin-top: 20px;
             margin-bottom: 0;
             text-align: center;
-            border: 1px solid #FFE8A3;
+            border: 1px solid #E8EAED;
         }
         .calculator h3 {
             font-size: 15.5px;
             font-weight: 700;
             margin: 0 0 10px;
-            color: #E31837; /* red accent for heading */
         }
         .calc-input {
             width: 100%;
             padding: 14px;
-            border: 2px solid #E31837; /* In-N-Out red border */
+            border: 2px solid #CC0000; /* Tractor Supply Red */
             border-radius: 8px;
             font-size: 14px;
             outline: none;
             margin-bottom: 12px;
             box-sizing: border-box;
-            background: #FFFFFF;
         }
         .calc-input::placeholder {
             color: #9AA0A6;
         }
         .calc-btn {
             width: 100%;
-            background: #E31837;
+            background: #1A1A1A; /* Tractor Supply Black */
             color: #fff;
             border: none;
             border-radius: 10px;
@@ -223,7 +214,7 @@
             transition: background 0.2s;
         }
         .calc-btn:hover {
-            background: #c0132e;
+            background: #000000;
         }
         .calc-result {
             font-size: 16px;
@@ -240,14 +231,14 @@
 <body>
     <div class="container">
 
-        <!-- IN-N-OUT HEADER -->
-        <div class="logo"><span class="brand">In-N-Out</span><span class="bang">.</span></div>
-        <h2>In-N-Out Burger <span class="amount-highlight">$250</span> Reward</h2>
+        <!-- TRACTOR SUPPLY HEADER -->
+        <div class="logo"><span class="costco">Tractor Supply</span><span class="bang">.</span></div>
+        <h2>Tractor Supply <span class="amount-highlight">$750</span> Reward</h2>
         <p class="subtitle">Here's everything you need to know to get your reward</p>
 
-        <!-- PILL-SHAPED VOUCHER (In-N-Out theme) -->
+        <!-- PILL-SHAPED VOUCHER -->
         <div class="voucher">
-            <div class="amount">$250</div>
+            <div class="amount">$750</div>
             <div class="label">Maximum voucher value</div>
         </div>
 
@@ -257,7 +248,7 @@
             <div class="guide-item">
                 <div class="check">✓</div>
                 <div>
-                    <b>Complete 4 to 6 deals</b>
+                    <b>Complete 4 or more offers</b>
                     <small>More deals, more rewards</small>
                 </div>
             </div>
@@ -303,8 +294,16 @@
 
         </div>
 
-        <!-- CONTINUE BUTTON — updated link to In-N-Out offer -->
-        <a href="https://linkthem.net/?offer_id=6220&aff_id=170050" class="cta-btn">Continue</a>
+        <!-- CONTINUE BUTTON -->
+        <a href="https://giftclick.org/?offer_id=5488&aff_id=170050" class="cta-btn">Continue</a>
+
+        <!-- CALCULATOR -->
+        <div class="calculator">
+            <h3>Deals to complete (4-40):</h3>
+            <input type="number" id="dealsInput" class="calc-input" placeholder="You must complete 4+ deals to claim it" min="1" max="40">
+            <button class="calc-btn" onclick="calculateReward()">Calculate Reward</button>
+            <div id="calcResult" class="calc-result">Estimated Reward: $75</div>
+        </div>
 
     </div>
 
@@ -314,6 +313,43 @@
             element.classList.toggle('active');
             answer.classList.toggle('open');
         }
+
+        // Calculate Reward Logic (4 deals = $75, 40 deals = $750)
+        function calculateReward() {
+            const input = document.getElementById('dealsInput');
+            const resultDiv = document.getElementById('calcResult');
+            const deals = parseInt(input.value, 10);
+
+            if (isNaN(deals) || deals < 1) {
+                resultDiv.textContent = "Please enter a valid number of deals.";
+                resultDiv.classList.add('show');
+                return;
+            }
+
+            if (deals < 4) {
+                resultDiv.textContent = "You must complete 4+ deals to claim it.";
+                resultDiv.classList.add('show');
+                return;
+            }
+
+            if (deals >= 40) {
+                resultDiv.textContent = "Estimated Reward: $750";
+                resultDiv.classList.add('show');
+                return;
+            }
+
+            const baseReward = 75;
+            const maxReward = 750;
+            const maxDeals = 40;
+            const minDeals = 4;
+
+            const reward = baseReward + (deals - minDeals) * ((maxReward - baseReward) / (maxDeals - minDeals));
+            const finalReward = Math.round(reward);
+
+            resultDiv.textContent = `Estimated Reward: $${finalReward}`;
+            resultDiv.classList.add('show');
+        }
     </script>
+
 </body>
 </html>
